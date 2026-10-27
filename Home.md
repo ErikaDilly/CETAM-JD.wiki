@@ -55,3 +55,6 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ [Relatório de Análise](https://docs.google.com/document/d/1KYONPRnhV7-XsvAzQVX60lPpG5sz6-sa/edit?usp=drive_link&ouid=114863655061148423308&rtpof=true&sd=true)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ [Codigo Fonte: InimigoComportamento.cs](https://drive.google.com/file/d/1tI9TsRgLz1kjAoSjzjgsAF8_p9TQCIA2/view?usp=drive_link)<br>
 8. [Aula 8 - 27/10](https://drive.google.com/file/d/1smFw3g_fWmIEnk11pt4_Kpup8Y2V7Y8y/view?usp=drive_link)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;📺 Vídeos Complementares (YouTube) – Assista para reforçar o conteúdo do PDF e dos vídeos acima:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ 🎬[Entenda o papel do HUD no seu jogo](https://www.youtube.com/shorts/96WGutZ9ApY)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ 🎬[O que é HUD? (Heads-Up Display) | Fábrica de Jogos](https://www.youtube.com/watch?v=IvlCp4WvemM)<br>
