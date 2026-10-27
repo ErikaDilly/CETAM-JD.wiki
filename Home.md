@@ -54,4 +54,4 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ [Estudo Dirigido para slide 13](https://docs.google.com/document/d/1yn5hrbaBrWnNi3Po7KG73FPcKRgvcsFT/edit?usp=drive_link&ouid=114863655061148423308&rtpof=true&sd=true)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ [Relatório de Análise](https://docs.google.com/document/d/1KYONPRnhV7-XsvAzQVX60lPpG5sz6-sa/edit?usp=drive_link&ouid=114863655061148423308&rtpof=true&sd=true)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ [Codigo Fonte: InimigoComportamento.cs](https://drive.google.com/file/d/1tI9TsRgLz1kjAoSjzjgsAF8_p9TQCIA2/view?usp=drive_link)<br>
-<!--8. [Aula 8 - 27/10](https://drive.google.com/file/d/1GHdVbYk6r1up83u55HAG3rYkRbjoO0dw/view?usp=sharing)<br>-->
+8. [Aula 8 - 27/10](https://drive.google.com/file/d/1smFw3g_fWmIEnk11pt4_Kpup8Y2V7Y8y/view?usp=drive_link)<br>
