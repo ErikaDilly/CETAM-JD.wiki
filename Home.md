@@ -93,6 +93,9 @@ Bem-vindo(a)! Aqui você encontra os materiais complementares de estudo.
 ### Aula 8 — 27/10
 📄 [Material da Aula](https://drive.google.com/file/d/1smFw3g_fWmIEnk11pt4_Kpup8Y2V7Y8y/view?usp=drive_link) · **+ Atividade em lab (Plano de Teste)**
 
+### Aula 9 — 28/10
+📄 [Revisão pra Prova](https://drive.google.com/file/d/10o1dz5t5U_YbV9FeE2tdLvnvZg8pC7UV/view?usp=drive_link)
+
 **Vídeos complementares (YouTube):**
 - 🎬 [Entenda o papel do HUD no seu jogo](https://www.youtube.com/shorts/96WGutZ9ApY)
 - 🎬 [O que é HUD? (Heads-Up Display)](https://www.youtube.com/watch?v=IvlCp4WvemM)
