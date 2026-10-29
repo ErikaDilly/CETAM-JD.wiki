@@ -111,6 +111,8 @@ Bem-vindo(a)! Aqui você encontra os materiais complementares de estudo.
 | 20/10 | ~~Atividade remota (Trello)~~ | ✅ |
 | 21/10 | Atividade remota (Playtesting) | ✅ |
 | 22/10 | ~~Sem atividade~~ | — |
-| 23/10 | Atividade remota (Mapas mentais) | ✅ |
-| 26/10 | Atividade em lab (Otimização de Código) | ✅ |
-| 27/10 | Atividade em lab (Plano de Teste) | ⬜ |
+| 23/10 | ~~Atividade remota (Mapas mentais)~~ | ✅ |
+| 26/10 | ~~Atividade em lab (Otimização de Código)~~ | ✅ |
+| 27/10 | ~~Atividade em lab (Plano de Teste)~~ | ✅ |
+| 28/10 | ~~Atividade em lab (Relatório de BugTracking)~~ | ✅ |
+| 29/10 | Prova | ✅ |
